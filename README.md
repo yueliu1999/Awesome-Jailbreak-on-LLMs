@@ -371,6 +371,7 @@ If you find this repository helpful for your research, we would greatly apprecia
 #### Learning-based Defense
 | Time | Title                                                        |  Venue  |                            Paper                             |                             Code                             |
 | ---- | ------------------------------------------------------------ | :-----: | :----------------------------------------------------------: | :----------------------------------------------------------: |
+| 2026.10 | **Beyond Refusal Patterns: Safe-Role Internalization for Robust and Generalizable LLM Safety Alignment** | arXiv'26 | [link](https://arxiv.org/abs/2610.07023) | [link](https://github.com/Code-PJH/SSRFT) |
 | 2026.05 | **EmbedGuard: Cross-Layer Detection and Provenance Attestation for Adversarial Embedding Attacks in RAG Systems** | IJCESEN'26 | [link](https://doi.org/10.22399/ijcesen.4869) | [link](https://github.com/neerazz/embedguard) |
 | 2026.01 | **Defending Large Language Models Against Jailbreak Attacks via In-Decoding Safety-Awareness Probing** | arXiv'26 | [link](https://arxiv.org/abs/2601.10543) | [link](https://github.com/zyz13590/SafeProbing) |
 | 2025.12 | **Rethinking Jailbreak Detection of Large Vision Language Models with Representational Contrastive Scoring** | arXiv'25 | [link](https://arxiv.org/abs/2512.12069) | [link](https://github.com/sarendis56/Jailbreak_Detection_RCS) |
