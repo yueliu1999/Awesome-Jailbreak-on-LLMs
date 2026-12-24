@@ -103,6 +103,7 @@ If you find this repository helpful for your research, we would greatly apprecia
 | 2026.01 | **Jailbreaking LLMs Without Gradients or Priors: Effective and Transferable Attacks** | arXiv | [link](https://arxiv.org/abs/2601.03420) | - |
 | 2025.12 | **Safe2Harm: Semantic Isomorphism Attacks for Jailbreaking Large Language Models** | arXiv | [link](https://arxiv.org/abs/2512.13703) | - |
 | 2025.11 | **"To Survive, I Must Defect": Jailbreaking LLMs via the Game-Theory Scenarios** | arXiv | [link](https://arxiv.org/abs/2511.16278) | - |
+| 2025.10 | **RedCodeAgent: Automatic Red-teaming Agent against Diverse Code Agents (RedCodeAgent)** | ICLR'26 | [link](https://arxiv.org/abs/2510.02609) | [link](https://github.com/1mocat/RedCodeAgent) |
 | 2025.10 | **Adjacent Words, Divergent Intents: Jailbreaking Large Language Models via Task Concurrency** | NeurIPS'25 | [link](https://arxiv.org/abs/2510.21189) | - |
 | 2025.10 | **Jailbreak Mimicry: Automated Discovery of Narrative-Based Jailbreaks for Large Language Models** | arXiv | [link](https://arxiv.org/abs/2510.22085) | - |
 | 2025.10 | **MetaBreak: Jailbreaking Online LLM Services via Special Token Manipulation** | arXiv | [link](https://arxiv.org/abs/2510.10271) | - |
@@ -564,6 +565,7 @@ If you find this repository helpful for your research, we would greatly apprecia
 | 2025.10 | **The Attacker Moves Second: Stronger Adaptive Attacks Bypass Defenses Against LLM Jailbreaks and Prompt Injections** | arXiv | [link](https://arxiv.org/abs/2510.09023) | - |
 | 2025.10 | **Bits Leaked per Query: Information-Theoretic Bounds on Adversarial Attacks against LLMs** | NeurIPS'25 | [link](https://arxiv.org/abs/2510.17000) | - |
 | 2025.08 | **JADES: A Universal Framework for Jailbreak Assessment via Decompositional Scoring** | arXiv | [link](https://arxiv.org/pdf/2508.20848) |  [link](https://trustairlab.github.io/jades.github.io/)  |
+| 2025.06 | **Poly-Guard: Massive Multi-Domain Safety Policy-Grounded Guardrail Dataset (Poly-Guard)** | NeurIPS'25 | [link](https://arxiv.org/abs/2506.19054) | [link](https://github.com/AI-secure/PolyGuard) |
 | 2025.06 | **Activation Approximations Can Incur Safety Vulnerabilities Even in Aligned LLMs: Comprehensive Analysis and Defense** | USENIX Security'25 | [link](https://www.arxiv.org/pdf/2502.00840) |  [link](https://github.com/Kevin-Zh-CS/QuadA)  |
 | 2025.05 | **Are Vision-Language Models Safe in the Wild? A Meme-Based Benchmark Study** | EMNLP'25 | [link](https://arxiv.org/pdf/2505.15389) |  [link](https://github.com/oneonlee/Meme-Safety-Bench)  |
 | 2025.05 | **PandaGuard: Systematic Evaluation of LLM Safety against Jailbreaking Attacks** | arXiv | [link](https://arxiv.org/pdf/2505.13862) |  [link](https://github.com/Beijing-AISI/panda-guard)  |
