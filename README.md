@@ -442,6 +442,7 @@ If you find this repository helpful for your research, we would greatly apprecia
 | 2025.10 | **Active Honeypot Guardrail System: Probing and Confirming Multi-Turn LLM Jailbreaks** | arXiv | [link](https://arxiv.org/abs/2510.15017) | - |
 | 2025.10 | **Proactive Defense against LLM Jailbreak** | arXiv | [link](https://arxiv.org/abs/2510.05052) | - |
 | 2025.09 | **LLM Jailbreak Detection for (Almost) Free!** | arXiv | [link](http://arxiv.org/abs/2509.14558) | [link](https://github.com/GuoruiC/FJD) |
+| 2025.08 | **Retrieval-Augmented Defense: Adaptive and Controllable Jailbreak Prevention for Large Language Models** | ACL'26 | [link](https://aclanthology.org/2026.acl-long.1895/) | [link](https://github.com/BruceYg/Retrieval-Augmented-Defense) |
 | 2025.05 | **Reasoning-to-Defend: Safety-Aware Reasoning Can Defend Large Language Models from Jailbreaking** | arXiv | [link](https://arxiv.org/pdf/2502.12970?) | [link](https://github.com/chuhac/Reasoning-to-Defend) |
 | 2024.11 | **Rapid Response: Mitigating LLM Jailbreaks with a Few Examples** | arXiv | [link](https://arxiv.org/pdf/2411.07494v1) | [link](https://github.com/rapidresponsebench/rapidresponsebench) |
 | 2024.10 | **RePD: Defending Jailbreak Attack through a Retrieval-based Prompt Decomposition Process (RePD)** | arXiv | [link](https://arxiv.org/pdf/2410.08660v1) |  - |
