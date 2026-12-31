@@ -672,6 +672,7 @@ If you find this repository helpful for your research, we would greatly apprecia
 - [Awesome-LRMs-Safety](https://github.com/WangCheng0116/Awesome-LRMs-Safety)
 - [Awesome-LALMs-Jailbreak](https://github.com/WangCheng0116/Awesome_LALMs_Jailbreak)
 - [Awesome-Embodied-AI-Safety](https://github.com/x-zheng16/Awesome-Embodied-AI-Safety)
+- [Awesome-MCP-Security](https://github.com/Puliczek/awesome-mcp-security)
 
 
 
